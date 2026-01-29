@@ -1,0 +1,9 @@
+Wavelength (m),Best Null,Ref_string,DOI
+1.55e-06,1.3e-05,"Weber+2004 (MAII)","https://doi.org/10.1117/12.550581"
+4.7e-6,2e-4,"Ranganathan+2024 (NICE)","TODO"
+10e-6,3.8e-7,"Martin+2012 (PDT)","https://doi.org/10.1364/ao.51.003907"
+10e-6,3.3e-6,"Gappinger+2009 (ANT)","https://doi.org/10.1364/AO.48.000868"
+638e-9,1.11e-7,"Samuele+2007","https://doi.org/10.1109/AERO.2007.353077"
+3.39e-6,1.0e-5,"Gabor+2008 (SYNAPSE)","https://doi.org/10.1117/12.789269"
+10e-6,3e-4,"Hinz+2000 (BLINC)","https://doi.org/10.1117/12.390225"
+3.39e-6,8e-3,"MILENE (in prep.)","TODO"

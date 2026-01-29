@@ -1,3 +1,10 @@
+# General
+.DS_Store
+.vscode/
+*.afdesign
+
+# Latex
+
 ## Core latex/pdflatex auxiliary files:
 *.aux
 *.lof

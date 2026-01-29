@@ -1,0 +1,2 @@
+git+https://github.com/fdannert/InLIFEsim.git@9505676d930ded907ecef2b5f5adfc59ee0ce2ff#egg=InLIFEsim
+git+https://github.com/fdannert/LIFEsim.git@da999aa93ff6dace0835a50783962e8ee23bf6de#egg=LIFEsim

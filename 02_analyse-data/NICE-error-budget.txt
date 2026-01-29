@@ -1,0 +1,64 @@
+Assumptions
+===========
+Wavelength: 6.00 µm
+Gaussian beam radius: 4.00 mm
+Fibre geometric coupling efficiency requirement: 90.00 %
+
+Static worst case errors
+========================
+Null depth requirement: 9.7e-06
+        OPD: 6.0 nm
+        DeltaI: 0.624 %
+                Shear between beam and fibre: 446.9 µm
+                Pointing between beam and fibre: 53.3 µrad
+        Jones formalism:
+        ----------------
+                DeltaI between s and p component: 1.248 %
+                OPD between s and p component: 11.9 nm
+        Polarisation ellipse formalism:
+        -------------------------------
+                Tilt angle between beams: 6.241 mrad
+                Minimum axis ratio of polarisation ellipse: 160.2
+Fibre geometric coupling efficiency requirement: 90.00 %
+        Shear between beam and fibre: 1298.4 µm
+        Pointing between beam and fibre: 155.0 µrad
+        Strehl: 0.900
+                wavefront error std-dev across pupil: 310.0 nm
+
+Dynamic worst case errors, during entire observation
+===============================
+mean null depth during observation: 9.7e-06:
+        opd_mean: 6.0 nm
+        opd_std: 6.0 nm
+        deltaI_mean: 0.624 %
+        deltaI_std: 0.624 %
+                beam_intensity_std: 0.624 %
+                wavefront_temporal_std: 150.9 nm
+                pointing_std: 44.9 µrad
+                shear_std: 375.8 µm
+        deltaI_sp_mean: 1.248 %
+        opd_sp_mean: 11.9 nm
+
+Dynamic error budget (during entire observation)
+==========================
+mean null depth during observation: 9.7e-06:
+        opd_mean: 2.4 nm
+        opd_std: 2.4 nm
+        deltaI_mean: 0.255 %
+        deltaI_std: 0.255 %
+                beam_intensity_std: 0.127 %
+                wavefront_temporal_std: 4.8e+01 nm
+                pointing_std: 20.3 µrad
+                shear_std: 169.8 µm
+        deltaI_sp_mean: 0.51 %
+        opd_sp_mean: 4.87 nm
+
+Dynamic error budget, drift
+170 µHz to 330 µHz (= 50 min. to 100 min.)
+============================
+Intensity mismatch (I1-I2)/(I1+I2) std: 0.08 %
+        shear_std: 1.02e+02 µm
+        pointing_std: 12.2 µrad
+        beam_intensity_std: 0.0462 %
+        wavefront_temporal_std: 0.365 nm
+OPD std: 0.59 nm

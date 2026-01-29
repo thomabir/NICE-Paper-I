@@ -1,0 +1,7 @@
+Wavelength 1 (m),Wavelength 2 (m),Best Null,Ref_str,DOI
+9.8e-6,10.5e-6,0.06,"Hinz+1998 (MMT)","https://doi.org/10.1117/12.317108"
+9.8e-6,10.5e-6,0.04,"Liu+2004 (BLINC)","http://dx.doi.org/10.1086/427922"
+1525e-9,1570e-9,7.05e-2,"Martinod+2021 (GLINT)","https://doi.org/10.1038/s41467-021-22769-x"
+2.0e-6,2.3e-6,7e-3,"Mennesson+2011 (PFN)","https://doi.org/10.1088/0004-637X/743/2/178"
+8e-6,13e-6,2e-2,"Defrere+2016 (LBTI)","http://dx.doi.org/10.3847/0004-637X/824/2/66"
+8e-6,12e-6,1e-2,"Serabyn+2006 (Keck)","https://doi.org/10.1117/12.672621"
